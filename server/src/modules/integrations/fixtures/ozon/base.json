@@ -1,0 +1,64 @@
+[
+  {
+    "stream": "accruals",
+    "externalId": "OZ-1001-1",
+    "payload": {
+      "posting_number": "OZ-1001-1",
+      "status": "delivered",
+      "accruals": [
+        {
+          "accrual_date": "2026-12-10",
+          "sku": 1001,
+          "quantity": 1,
+          "seller_price": { "amount": "1450.00", "currency": "RUB" },
+          "type_id": 100,
+          "accrued": { "amount": "1450.00", "currency": "RUB" }
+        },
+        { "accrual_date": "2026-12-10", "type_id": 101, "accrued": { "amount": "-220.00", "currency": "RUB" } },
+        { "accrual_date": "2026-12-10", "type_id": 102, "accrued": { "amount": "-90.00", "currency": "RUB" } },
+        { "accrual_date": "2026-12-10", "type_id": 103, "accrued": { "amount": "-100.00", "currency": "RUB" } }
+      ]
+    }
+  },
+  {
+    "stream": "accruals",
+    "externalId": "OZ-1002-1",
+    "payload": {
+      "posting_number": "OZ-1002-1",
+      "status": "delivered",
+      "accruals": [
+        {
+          "accrual_date": "2026-12-12",
+          "sku": 1002,
+          "quantity": 1,
+          "seller_price": { "amount": "1200.00", "currency": "RUB" },
+          "type_id": 100,
+          "accrued": { "amount": "1200.00", "currency": "RUB" }
+        },
+        { "accrual_date": "2026-12-12", "type_id": 101, "accrued": { "amount": "-120.00", "currency": "RUB" } },
+        { "accrual_date": "2026-12-12", "type_id": 102, "accrued": { "amount": "-60.00", "currency": "RUB" } },
+        { "accrual_date": "2026-12-12", "type_id": 103, "accrued": { "amount": "-40.00", "currency": "RUB" } }
+      ]
+    }
+  },
+  {
+    "stream": "accruals",
+    "externalId": "OZ-1999-1",
+    "payload": {
+      "posting_number": "OZ-1999-1",
+      "status": "delivered",
+      "accruals": [
+        {
+          "accrual_date": "2026-12-13",
+          "sku": 1999,
+          "quantity": 1,
+          "seller_price": { "amount": "900.00", "currency": "RUB" },
+          "type_id": 100,
+          "accrued": { "amount": "900.00", "currency": "RUB" }
+        },
+        { "accrual_date": "2026-12-13", "type_id": 101, "accrued": { "amount": "-100.00", "currency": "RUB" } },
+        { "accrual_date": "2026-12-13", "type_id": 102, "accrued": { "amount": "-50.00", "currency": "RUB" } }
+      ]
+    }
+  }
+]

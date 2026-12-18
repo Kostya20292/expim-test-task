@@ -1,0 +1,17 @@
+{
+  "name": "expim",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.4.2",
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,magenta \"pnpm --filter @expim/server dev\" \"pnpm --filter @expim/client dev\"",
+    "test": "pnpm -r --if-present test",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "format": "prettier --write .",
+    "db:reset": "pnpm --filter @expim/server db:reset"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0",
+    "prettier": "^3.7.4"
+  }
+}

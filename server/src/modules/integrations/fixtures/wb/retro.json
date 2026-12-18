@@ -1,0 +1,31 @@
+[
+  {
+    "stream": "sales",
+    "externalId": "WB-S-001",
+    "payload": {
+      "rrdId": 1,
+      "srid": "WB-S-001",
+      "docTypeName": "Продажа",
+      "saleDt": "2026-12-11",
+      "nmId": 2002,
+      "quantity": 1,
+      "retailPrice": 1250,
+      "ppvzSalesCommission": 160,
+      "deliveryRub": 70
+    }
+  },
+  {
+    "stream": "returns",
+    "externalId": "WB-R-001",
+    "payload": {
+      "rrdId": 2,
+      "srid": "WB-S-001",
+      "docTypeName": "Возврат",
+      "returnDt": "2026-12-14",
+      "nmId": 2002,
+      "quantity": 1,
+      "retailPrice": 1250,
+      "deliveryRub": 50
+    }
+  }
+]
