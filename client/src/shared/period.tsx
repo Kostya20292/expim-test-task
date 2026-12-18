@@ -44,7 +44,8 @@ const usePeriodState = () => {
     queryFn: () => apiFetch<ReportPeriod | null>('/api/reports/period'),
     enabled: mode === 'all' || isDefault,
   })
-  const monthIsEmpty = isDefault && bounds.isSuccess && bounds.data !== null && !overlapsMonth(bounds.data, month)
+  const monthIsEmpty =
+    isDefault && bounds.isSuccess && bounds.data !== null && !overlapsMonth(bounds.data, month)
   const all = mode === 'all' || monthIsEmpty
   const resolved = mode === 'all' ? bounds.isSuccess : !isDefault || !bounds.isPending
   const from = (all && bounds.data?.from) || (!all && params.get('from')) || month.from
